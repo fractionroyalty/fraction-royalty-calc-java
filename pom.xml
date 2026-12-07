@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>io.github.fractionroyalty</groupId>
+  <artifactId>fraction-royalty-calc</artifactId>
+  <version>1.0.0</version>
+  <packaging>jar</packaging>
+  <name>fraction-royalty-calc</name>
+  <description>Small helpers for royalty decimal and net revenue interest math, published by Fraction Royalty, which helps landowners with mineral and royalty interests.</description>
+  <url>https://fractionroyalty.com/</url>
+  <licenses>
+    <license><name>MIT License</name><url>https://opensource.org/licenses/MIT</url></license>
+  </licenses>
+  <developers>
+    <developer><id>fractionroyalty</id><name>Fraction Royalty</name><email>ericw@fractionroyalty.com</email><url>https://fractionroyalty.com/</url><organization>Fraction Royalty</organization><organizationUrl>https://fractionroyalty.com/</organizationUrl></developer>
+  </developers>
+  <scm>
+    <url>https://github.com/fractionroyalty/fraction-royalty-calc-java</url>
+    <connection>scm:git:https://github.com/fractionroyalty/fraction-royalty-calc-java.git</connection>
+  </scm>
+  <properties><maven.compiler.release>8</maven.compiler.release></properties>
+</project>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
